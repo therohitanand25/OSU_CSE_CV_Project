@@ -1,6 +1,6 @@
 # Project Overview
 
-This repository contains the final project for the Ohio State University Computer Vision course, completed by my partner Rohit Anand and me. The project focuses on **lighting-invariant soybean disease detection** by comparing a custom **Mahalanobis distance-based classifier** with a **Random Forest classifier** under both normal and synthetically altered lighting conditions.
+This repository contains the final project for the Ohio State University Computer Vision course, completed by my partner Ted and me (Rohit). The project focuses on **lighting-invariant soybean disease detection** by comparing a custom **Mahalanobis distance-based classifier** with a **Random Forest classifier** under both normal and synthetically altered lighting conditions.
 
 The goal was to demonstrate how classical image processing techniques such as background subtraction and shape descriptor extraction, when combined with basic machine learning algorithms, can be applied to solve real-world agricultural problems.
 
